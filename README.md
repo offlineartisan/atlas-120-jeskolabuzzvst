@@ -1,10 +1,16 @@
 # atlas-120-jeskolabuzzvst
 
-Windows VST3 wrapper bringing classic Jeskola Buzz tracker machines into modern DAWs
+**Tracker machine** · Sequence a bit-reduced tracker voice.
+
+![Atlas 120 Tracker machine CLAP editor with Transpose, Pulse, Crunch and Slide controls](docs/screenshot.png)
+
+[More in FM and chiptune](https://github.com/offlineartisan/gedk-atlas#fm-and-chiptune) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [aleph-void/JeskolaBuzzVST](https://github.com/aleph-void/JeskolaBuzzVST) (MIT) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Windows VST3 wrapper bringing classic Jeskola Buzz tracker machines into modern DAWs
 
 ## Download (Linux & macOS CLAP)
 
